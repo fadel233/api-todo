@@ -1,0 +1,155 @@
+# ============================================
+# FICHIERS SENSIBLES & CONFIGURATION
+# ============================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ============================================
+# DEPENDENCIES
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================================
+# LOGS
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ============================================
+# BASES DE DONNÉES
+# ============================================
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+/data/
+/database/
+
+# ============================================
+# CACHE & FICHIERS TEMPORAIRES
+# ============================================
+.cache/
+*.cache
+.temp/
+tmp/
+temp/
+.tmp/
+
+# ============================================
+# COUVERTURE DE TESTS
+# ============================================
+coverage/
+*.lcov
+.nyc_output/
+test-results/
+*.coverage
+
+# ============================================
+# BUILD & DIST
+# ============================================
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# ============================================
+# IDE & EDITEURS
+# ============================================
+# VSCode
+.vscode/
+.vscode-test/
+*.code-workspace
+
+# JetBrains (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================
+# SYSTÈME D'EXPLOITATION
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================
+# UPLOADS & FICHIERS UTILISATEURS
+# ============================================
+uploads/
+public/uploads/
+storage/
+
+# ============================================
+# DOCUMENTATION GÉNÉRÉE
+# ============================================
+docs/generated/
+api-docs/generated/
+
+# ============================================
+# PM2 (Process Manager)
+# ============================================
+.pm2/
+ecosystem.config.js
+
+# ============================================
+# DOCKER (optionnel)
+# ============================================
+# docker-compose.override.yml
+# .dockerignore
+
+# ============================================
+# DIVERS
+# ============================================
+.eslintcache
+.stylelintcache
+*.bak
+*.backup
+*.old
+package-lock.json.backup
